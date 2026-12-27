@@ -1,5 +1,5 @@
  HEAD
-Hi! I'm a first year engineering student .
+Hi! I'm a first year engineering student from Extc .
 I'm learning Git and GitHub.
 I'm excited to contribute to open source project.
 
